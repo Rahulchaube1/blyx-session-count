@@ -1,0 +1,12 @@
+{
+  "session_count": {
+    "prefix": "session_count",
+    "body": "session_count(${1:times}, ${2:timeout})",
+    "description": "Session Count \u00b7 Count activity sessions in a sorted event timeline. A gap strictly greater than the timeout starts a new session."
+  },
+  "Import session_count": {
+    "prefix": "use_session_count",
+    "body": "use vendor::session_count::session_count;",
+    "description": "Import the installed Session Count module"
+  }
+}
