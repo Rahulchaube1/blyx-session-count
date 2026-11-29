@@ -6,6 +6,9 @@ Count activity sessions in a sorted event timeline. A gap strictly greater than 
 
 Calendar, time and scheduling · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-session-count](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-session-count.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-session-count)
+
 ## Function
 
 ```blyx
